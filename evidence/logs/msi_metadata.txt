@@ -10,7 +10,7 @@ Directory: LocalAppDataFolder\Programs\KhaledKanawati\HelloWorld
 File                        Size
 ----                        ----
 71fvuvdo.exe|HelloWorld.exe 4608
-README.md                    885
+README.md                   1419
 HELP.txt                     308
 dklylyey.txt|user_guide.txt  799
 

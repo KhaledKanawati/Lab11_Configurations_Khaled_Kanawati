@@ -1,0 +1,25 @@
+{
+  "timezone": "Asia/Beirut",
+  "screenshots": [
+    {
+      "file": "01_windows_installed.jpg",
+      "saved_at_utc": "2026-12-03T22:26:08.904Z",
+      "window": "Khaled - Programs and Features",
+      "sha256": "8957a917c6a04ac4312ba24bc27d336ddb5657419cfb53727df3ee6fcfc851bd",
+      "saved_at_machine_offset": "2026-12-04T00:26:08.904000+02:00",
+      "image_edits": [],
+      "cursor": "Outside the captured window"
+    },
+    {
+      "file": "02_msi_properties.jpg",
+      "saved_at_utc": "2026-12-03T22:25:45.219Z",
+      "window": "helloworld_Khaled_Kanawati Properties",
+      "sha256": "9351ff327c7e974435df5f2cde9a609e45027524725732582fde96d79de7fa73",
+      "saved_at_machine_offset": "2026-12-04T00:25:45.219000+02:00",
+      "image_edits": [],
+      "cursor": "Outside the captured window"
+    }
+  ],
+  "description": "Original, unedited captures of the actual Windows application and MSI file properties.",
+  "terminal_screenshots": "Four captures remain to be supplied manually."
+}
