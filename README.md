@@ -29,3 +29,14 @@ Expected output: `Hello, World from Khaled_Kanawati!`
 The Windows installer uses the current user's LocalAppData folder and does
 not require a machine-wide installation. See `docs/user_guide.txt` for paths
 and uninstall commands.
+
+## Report and verification
+
+`lab11_Khaled_Kanawati.docx` explains the MSI components, DEB structure and
+recorded installation results. Both packages installed and printed the expected
+greeting. Original build logs, MSI properties and installation checks are in
+`evidence/logs/`. Package checksums are in `evidence/logs/SHA256SUMS.txt`.
+
+`source.zip` contains the application source, packaging files, documentation
+and build scripts. Screenshot evidence is still pending; the required captures
+are listed in `SCREENSHOTS_TO_ADD.txt`.

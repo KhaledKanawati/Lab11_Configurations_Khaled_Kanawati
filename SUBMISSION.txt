@@ -21,6 +21,9 @@ The required MSI and DEB builds and installation checks passed. RPM is an
 optional handout exercise and is not included. Complete the screenshot
 checklist before submitting the final lab.
 
-The project has local Git commits and no GitHub remote. The full ZIP also
-includes source.zip and lab11_history.bundle. Restore the history with:
+Repository:
+https://github.com/KhaledKanawati/Lab11_Configurations_Khaled_Kanawati
+
+The repository includes the original local implementation commits. The full
+ZIP also includes source.zip and lab11_history.bundle. Restore the history with:
 git clone lab11_history.bundle lab11_local
