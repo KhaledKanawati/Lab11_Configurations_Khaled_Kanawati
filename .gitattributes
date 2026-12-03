@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.c text eol=lf
+*.md text eol=lf
+packaging/debian/control text eol=lf
+evidence/** -text
+*.msi binary
+*.deb binary

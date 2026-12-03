@@ -1,0 +1,26 @@
+LAB 11 SUBMISSION
+Khaled Kanawati
+
+Required packages
+packages/helloworld_Khaled_Kanawati.msi
+packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
+
+Source and instructions
+Source files: src/
+Build and verification scripts: scripts/
+README.md, docs/HELP.txt and docs/user_guide.txt
+DEB metadata: packaging/debian/control
+MSI project: packaging/windows/Product.wxs
+
+Report and evidence
+lab11_Khaled_Kanawati.docx
+evidence/logs/
+SCREENSHOTS_TO_ADD.txt lists the remaining screenshot evidence.
+
+The required MSI and DEB builds and installation checks passed. RPM is an
+optional handout exercise and is not included. Complete the screenshot
+checklist before submitting the final lab.
+
+The project has local Git commits and no GitHub remote. The full ZIP also
+includes source.zip and lab11_history.bundle. Restore the history with:
+git clone lab11_history.bundle lab11_local

@@ -1,0 +1,41 @@
+$ cat /etc/os-release
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+$ dpkg --path-include=/usr/share/doc/helloworld-khaled-kanawati* -i packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
+(Reading database ... 11832 files and directories currently installed.)
+Preparing to unpack .../helloworld_Khaled_Kanawati_1.0.0_amd64.deb ...
+Unpacking helloworld-khaled-kanawati (1.0.0) over (1.0.0) ...
+Setting up helloworld-khaled-kanawati (1.0.0) ...
+$ dpkg -l helloworld-khaled-kanawati
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                       Version      Architecture Description
++++-==========================-============-============-==================================
+ii  helloworld-khaled-kanawati 1.0.0        amd64        Hello World application for Lab 11
+$ dpkg-query -W -f=${Status} helloworld-khaled-kanawati
+install ok installed
+$ helloworld_khaled_kanawati
+Hello, World from Khaled_Kanawati!
+$ file /usr/local/bin/helloworld_khaled_kanawati
+/usr/local/bin/helloworld_khaled_kanawati: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=36cfb188820f3053844f758f521b98c21dd98f2b, for GNU/Linux 3.2.0, not stripped
+$ dpkg -L helloworld-khaled-kanawati
+/.
+/usr
+/usr/local
+/usr/local/bin
+/usr/local/bin/helloworld_khaled_kanawati
+/usr/share
+/usr/share/doc
+/usr/share/doc/helloworld-khaled-kanawati
+/usr/share/doc/helloworld-khaled-kanawati/HELP.txt
+/usr/share/doc/helloworld-khaled-kanawati/README.md
+/usr/share/doc/helloworld-khaled-kanawati/user_guide.txt
+PASS: installed executable and all three documentation files verified.

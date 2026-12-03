@@ -1,0 +1,7 @@
+Windows x64
+C# compiler: .NET Framework v4.0.30319
+WiX Toolset: 3.14.1.8722
+Debian verification: Docker container lab11-debian-khaled
+gcc (Debian 12.2.0-14+deb12u1) 12.2.0
+Debian 'dpkg-deb' package archive backend version 1.21.23 (amd64).
+amd64

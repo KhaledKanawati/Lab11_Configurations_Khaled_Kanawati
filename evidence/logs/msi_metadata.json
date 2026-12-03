@@ -1,0 +1,26 @@
+{
+  "ProductName": "Hello World - Khaled Kanawati",
+  "ProductVersion": "1.0.0",
+  "Manufacturer": "Khaled Kanawati",
+  "ProductCode": "{D21FCB9C-90A7-4304-9406-5896D7613AF9}",
+  "UpgradeCode": "{568E8334-E14B-4519-847A-82FCE7094D1B}",
+  "Scope": "per-user",
+  "Files": [
+    {
+      "File": "71fvuvdo.exe|HelloWorld.exe",
+      "Size": 4608
+    },
+    {
+      "File": "README.md",
+      "Size": 885
+    },
+    {
+      "File": "HELP.txt",
+      "Size": 308
+    },
+    {
+      "File": "dklylyey.txt|user_guide.txt",
+      "Size": 799
+    }
+  ]
+}

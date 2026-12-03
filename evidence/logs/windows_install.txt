@@ -1,0 +1,13 @@
+> msiexec /i helloworld_Khaled_Kanawati.msi /qn /norestart /L*v msi_install_verbose.txt
+Windows Installer exit code: 0
+> HelloWorld.exe (installed copy)
+Hello, World from Khaled_Kanawati!
+
+Name           Length
+----           ------
+HelloWorld.exe   4608
+HELP.txt          308
+README.md         885
+user_guide.txt    799
+PASS: installed executable hash and all three documentation files verified.
+
