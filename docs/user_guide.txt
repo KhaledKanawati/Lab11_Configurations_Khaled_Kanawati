@@ -1,0 +1,24 @@
+HELLO WORLD USER GUIDE
+Khaled Kanawati
+
+Windows installation
+Run helloworld_Khaled_Kanawati.msi. The per-user installer places the
+application and documentation in:
+%LOCALAPPDATA%\Programs\KhaledKanawati\HelloWorld
+
+Open PowerShell and run:
+& "$env:LOCALAPPDATA\Programs\KhaledKanawati\HelloWorld\HelloWorld.exe"
+
+Remove the application through Programs and Features, or run:
+msiexec /x helloworld_Khaled_Kanawati.msi
+
+Debian installation
+sudo dpkg -i helloworld_Khaled_Kanawati_1.0.0_amd64.deb
+helloworld_khaled_kanawati
+
+The binary is installed in /usr/local/bin. Documentation is installed in
+/usr/share/doc/helloworld-khaled-kanawati, following the lab layout.
+Remove the package with sudo dpkg -r helloworld-khaled-kanawati.
+
+Expected output on either system
+Hello, World from Khaled_Kanawati!

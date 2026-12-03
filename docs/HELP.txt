@@ -1,0 +1,7 @@
+HELLO WORLD HELP
+
+This application prints Hello, World from Khaled_Kanawati! and exits.
+It does not require arguments, network access or configuration files.
+
+Windows: open PowerShell in the installed folder and run .\HelloWorld.exe.
+Linux: run helloworld_khaled_kanawati from a terminal after installation.
