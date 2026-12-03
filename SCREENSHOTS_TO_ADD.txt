@@ -2,27 +2,23 @@ LAB 11 SCREENSHOT CHECKLIST
 
 The MSI and DEB packages were built, installed and executed successfully.
 Raw build logs, installation logs and MSI metadata are in evidence/logs/.
-Two original, cursor-free screenshots were captured on 4 December 2026:
+Three original screenshots are saved for 4 December 2026:
 evidence/screenshots/01_windows_installed.jpg
 evidence/screenshots/02_msi_properties.jpg
+evidence/screenshots/03_windows_build.png
 
-Four terminal screenshots remain before submission:
+Three terminal screenshots remain before submission:
 
-1. WiX candle/light output showing helloworld_Khaled_Kanawati.msi was built.
-2. The MSI installation command, exit code 0 and the installed app's greeting.
-3. Debian terminal showing gcc and dpkg-deb --build for the named DEB file.
-4. Debian installation, dpkg -l status ii, and the installed app's greeting.
+1. The MSI installation command, exit code 0 and the installed app's greeting.
+2. Debian terminal showing gcc and dpkg-deb --build for the named DEB file.
+3. Debian installation, dpkg -l status ii, and the installed app's greeting.
 
 Use the actual machine and current date/time. Move the pointer outside the
 captured window. Keep commands, the package name and relevant output visible.
 Save the original captures in evidence/screenshots/ and add them to the report.
 Do not substitute rendered text images for terminal screenshots.
 
-The WiX build console is already open with the title:
-Lab 11 - Khaled Kanawati - MSI build
-Maximize it and capture its actual successful build output.
-
-For the remaining three captures, open PowerShell in the existing project
+For the remaining captures, open PowerShell in the existing project
 folder and run these commands one at a time. Each pauses for the screenshot:
 
 .\scripts\manual_screenshots.ps1 -Phase windows-check

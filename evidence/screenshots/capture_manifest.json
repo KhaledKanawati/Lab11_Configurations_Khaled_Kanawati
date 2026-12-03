@@ -18,8 +18,15 @@
       "saved_at_machine_offset": "2026-12-04T00:25:45.219000+02:00",
       "image_edits": [],
       "cursor": "Outside the captured window"
+    },
+    {
+      "file": "03_windows_build.png",
+      "source": "Original image supplied by Khaled Kanawati",
+      "visible_command_timestamp": "2026-12-04T00:18:49+02:00",
+      "sha256": "352767d35fb0b1af6e1fb34decfef8a35f77b7814dbf31f9135e161cfb58caf6",
+      "image_edits": []
     }
   ],
   "description": "Original, unedited captures of the actual Windows application and MSI file properties.",
-  "terminal_screenshots": "Four captures remain to be supplied manually."
+  "terminal_screenshots": "Three captures remain to be supplied manually."
 }

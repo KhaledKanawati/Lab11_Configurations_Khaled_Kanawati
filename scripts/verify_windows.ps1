@@ -1,5 +1,6 @@
 param([string]$MsiPath)
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'file_hash.ps1')
 $project = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
 if (-not $MsiPath) { $MsiPath = Join-Path $project 'packages\helloworld_Khaled_Kanawati.msi' }
 $MsiPath = (Resolve-Path -LiteralPath $MsiPath).Path
@@ -21,7 +22,7 @@ foreach ($name in @('HelloWorld.exe','README.md','HELP.txt','user_guide.txt')) {
     if (-not (Test-Path -LiteralPath (Join-Path $installDir $name))) { throw "Missing installed file: $name" }
 }
 Get-ChildItem -LiteralPath $installDir | Select-Object Name,Length
-$sourceHash=(Get-FileHash -LiteralPath "$project\build\windows\HelloWorld.exe" -Algorithm SHA256).Hash
-$installedHash=(Get-FileHash -LiteralPath "$installDir\HelloWorld.exe" -Algorithm SHA256).Hash
+$sourceHash=Get-Sha256 "$project\build\windows\HelloWorld.exe"
+$installedHash=Get-Sha256 "$installDir\HelloWorld.exe"
 if ($sourceHash -ne $installedHash) { throw 'Installed executable differs from compiled source.' }
 Write-Host 'PASS: installed executable hash and all three documentation files verified.'
