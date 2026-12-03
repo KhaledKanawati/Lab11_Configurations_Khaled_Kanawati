@@ -1,0 +1,42 @@
+LAB 11 SUBMISSION CHECKLIST
+Khaled Kanawati
+Checked on 4 December 2026
+
+Required MSI and DEB exercises
+[x] Windows C# source: src/windows/HelloWorld.cs
+[x] Linux C source: src/linux/helloworld.c
+[x] Named MSI: packages/helloworld_Khaled_Kanawati.msi
+[x] Named DEB: packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
+[x] Source archive: source.zip
+[x] Compile and run instructions: README.md
+[x] Help and user guide: docs/HELP.txt and docs/user_guide.txt
+[x] MSI features, components and directories explained in the report
+[x] DEB structure and control fields explained in the report
+[x] Debian control file: packaging/debian/control
+[x] MSI metadata export: evidence/logs/msi_metadata.json and msi_metadata.txt
+
+Required screenshot proof (evidence/screenshots/)
+[x] MSI creation with WiX: 03_windows_build.png
+[x] MSI installed in Programs and Features: 01_windows_installed.jpg
+[x] MSI package properties: 02_msi_properties.jpg
+[x] MSI installation and installed application output: 04_windows_install.png
+[x] Debian package creation and metadata: 05_debian_build.png
+[x] Debian installation, installed status and output: 06_debian_install.png
+[x] All six screenshots included in lab11_Khaled_Kanawati.docx
+
+Package checks
+[x] Both installed programs print Hello, World from Khaled_Kanawati!
+[x] Installed binaries match the compiled binaries
+[x] Both packages contain the executable, README, help and user guide
+[x] Debian archive ownership, executable permissions and control file checked
+[x] MSI embedded files checked against the installed files
+[x] Final package hashes recorded in evidence/logs/SHA256SUMS.txt
+[x] Source archive and final report checked
+
+The installers retain the README snapshot from the recorded builds, including
+its earlier screenshot-status note. The final repository README and this
+checklist record the completed evidence. The installer payloads were kept
+unchanged so the submitted binaries match the installation captures.
+
+Linux checks used Debian 12 in Docker. RPM is explicitly optional in the
+handout and is not part of the required MSI/DEB submission.

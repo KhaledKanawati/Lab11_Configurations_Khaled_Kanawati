@@ -1,0 +1,61 @@
+{
+  "checked_on": "2026-12-04",
+  "msi_files": [
+    {
+      "file": "HelloWorld.exe",
+      "bytes": 4608,
+      "sha256": "78793f0cba40efea2c60f9bbbfcb99d801300632b1d00a9161381969341747c2",
+      "matches_installed_file": true
+    },
+    {
+      "file": "README.md",
+      "bytes": 1419,
+      "sha256": "a1d5f256cd376f2ee61cfb1c905a36f3c541a2e75279358cd0f4ddda7d3d4b2e",
+      "matches_installed_file": true
+    },
+    {
+      "file": "HELP.txt",
+      "bytes": 308,
+      "sha256": "e10e5a16d91e51929a0b4ac735d6eb07fa66f20eb89538042e704e407d2d8608",
+      "matches_installed_file": true
+    },
+    {
+      "file": "user_guide.txt",
+      "bytes": 799,
+      "sha256": "9c209a106f666c0a923e738a031c9a70f601a9339b1006b008d3f12b879d232c",
+      "matches_installed_file": true
+    }
+  ],
+  "deb_files": [
+    {
+      "path": "usr/local/bin/helloworld_khaled_kanawati",
+      "bytes": 15968,
+      "sha256": "a98bb7c1034a0db4d626c03b0007cabc2de8cc374b8c670075601a086f4c0fb0"
+    },
+    {
+      "path": "usr/share/doc/helloworld-khaled-kanawati/HELP.txt",
+      "bytes": 308,
+      "sha256": "e10e5a16d91e51929a0b4ac735d6eb07fa66f20eb89538042e704e407d2d8608"
+    },
+    {
+      "path": "usr/share/doc/helloworld-khaled-kanawati/README.md",
+      "bytes": 1419,
+      "sha256": "a1d5f256cd376f2ee61cfb1c905a36f3c541a2e75279358cd0f4ddda7d3d4b2e"
+    },
+    {
+      "path": "usr/share/doc/helloworld-khaled-kanawati/user_guide.txt",
+      "bytes": 799,
+      "sha256": "9c209a106f666c0a923e738a031c9a70f601a9339b1006b008d3f12b879d232c"
+    }
+  ],
+  "deb_control_matches_source": true,
+  "deb_root_ownership": true,
+  "deb_executable_permissions": true,
+  "windows_binary_matches_compiled_file": true,
+  "linux_binary_matches_compiled_file": true,
+  "package_readme": "Both installers contain the same 1419-byte README snapshot from the recorded builds. Final evidence status is in the repository README and SUBMISSION_CHECKLIST.txt.",
+  "package_sha256": {
+    "helloworld_Khaled_Kanawati.msi": "f4ae6985274eee0d275d9b8248b244c22999615f27ada79078447f1c098f4614",
+    "helloworld_Khaled_Kanawati_1.0.0_amd64.deb": "2023a2114b83a38cf5cc18e9c8714549375cacc0a120ce9dab6c1e9d7175fe08"
+  }
+}

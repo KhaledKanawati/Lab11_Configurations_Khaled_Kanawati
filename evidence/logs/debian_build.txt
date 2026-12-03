@@ -1,9 +1,9 @@
-$ gcc -Wall -Wextra -Werror -O2 -o build/linux/helloworld_khaled_kanawati src/linux/helloworld.c
+﻿$ gcc -Wall -Wextra -Werror -O2 -o build/linux/helloworld_khaled_kanawati src/linux/helloworld.c
 $ dpkg-deb --root-owner-group --build build/linux/package packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
 dpkg-deb: building package 'helloworld-khaled-kanawati' in 'packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb'.
 $ dpkg-deb --info packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
  new Debian package, version 2.0.
- size 3924 bytes: control archive=432 bytes.
+ size 3924 bytes: control archive=428 bytes.
      304 bytes,     9 lines      control              
  Package: helloworld-khaled-kanawati
  Version: 1.0.0
@@ -18,11 +18,11 @@ $ dpkg-deb --contents packages/helloworld_Khaled_Kanawati_1.0.0_amd64.deb
 drwxr-xr-x root/root         0 2026-12-03 06:00 ./
 drwxr-xr-x root/root         0 2026-12-03 06:00 ./usr/
 drwxr-xr-x root/root         0 2026-12-03 06:00 ./usr/local/
-drwxr-xr-x root/root         0 2026-12-03 22:22 ./usr/local/bin/
--rwxr-xr-x root/root     15968 2026-12-03 22:22 ./usr/local/bin/helloworld_khaled_kanawati
+drwxr-xr-x root/root         0 2026-12-03 23:18 ./usr/local/bin/
+-rwxr-xr-x root/root     15968 2026-12-03 23:18 ./usr/local/bin/helloworld_khaled_kanawati
 drwxr-xr-x root/root         0 2026-12-03 06:00 ./usr/share/
 drwxr-xr-x root/root         0 2026-12-03 06:00 ./usr/share/doc/
-drwxr-xr-x root/root         0 2026-12-03 22:22 ./usr/share/doc/helloworld-khaled-kanawati/
--rw-r--r-- root/root       308 2026-12-03 22:22 ./usr/share/doc/helloworld-khaled-kanawati/HELP.txt
--rw-r--r-- root/root      1419 2026-12-03 22:22 ./usr/share/doc/helloworld-khaled-kanawati/README.md
--rw-r--r-- root/root       799 2026-12-03 22:22 ./usr/share/doc/helloworld-khaled-kanawati/user_guide.txt
+drwxr-xr-x root/root         0 2026-12-03 23:18 ./usr/share/doc/helloworld-khaled-kanawati/
+-rw-r--r-- root/root       308 2026-12-03 23:18 ./usr/share/doc/helloworld-khaled-kanawati/HELP.txt
+-rw-r--r-- root/root      1419 2026-12-03 23:18 ./usr/share/doc/helloworld-khaled-kanawati/README.md
+-rw-r--r-- root/root       799 2026-12-03 23:18 ./usr/share/doc/helloworld-khaled-kanawati/user_guide.txt

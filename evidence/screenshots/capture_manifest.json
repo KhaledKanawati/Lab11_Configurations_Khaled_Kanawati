@@ -22,11 +22,104 @@
     {
       "file": "03_windows_build.png",
       "source": "Original image supplied by Khaled Kanawati",
-      "visible_command_timestamp": "2026-12-04T00:18:49+02:00",
-      "sha256": "352767d35fb0b1af6e1fb34decfef8a35f77b7814dbf31f9135e161cfb58caf6",
-      "image_edits": []
+      "original_sha256": "352767d35fb0b1af6e1fb34decfef8a35f77b7814dbf31f9135e161cfb58caf6",
+      "original_dimensions": [
+        1104,
+        481
+      ],
+      "sha256": "294e563ed33ecd66b1ea38f8c79e79700def12e1361eae7ae0746b22c6c559b4",
+      "image_edits": [
+        {
+          "operation": "lossless outer-margin pixel crop",
+          "rectangle_left_top_right_bottom": [
+            15,
+            5,
+            1104,
+            481
+          ],
+          "authorization": "User approved trimming only the outer margins",
+          "retained_pixels_verified_equal_to_original": true
+        }
+      ],
+      "cursor": "No pointer visible in the retained terminal area",
+      "visible_command_timestamp": "2026-12-04T00:18:49+02:00"
+    },
+    {
+      "file": "04_windows_install.png",
+      "source": "Original image supplied by Khaled Kanawati",
+      "original_sha256": "03f28c6ac15bb6411090440d87293de5f1897092404a3eaab429f0bc1647892c",
+      "original_dimensions": [
+        941,
+        277
+      ],
+      "sha256": "b6ca81729bc3ffeb8ea40ec6f4799cd58560045a66e52742e62c9606ed56929a",
+      "image_edits": [
+        {
+          "operation": "lossless outer-margin pixel crop",
+          "rectangle_left_top_right_bottom": [
+            2,
+            11,
+            941,
+            277
+          ],
+          "authorization": "User approved trimming only the outer margins",
+          "retained_pixels_verified_equal_to_original": true
+        }
+      ],
+      "cursor": "No pointer visible in the retained terminal area",
+      "visible_command_timestamp": "2026-12-04T01:18:37+02:00"
+    },
+    {
+      "file": "05_debian_build.png",
+      "source": "Original image supplied by Khaled Kanawati",
+      "original_sha256": "d194412499131c87f230522dd4cbe4dc48538aedb66866b39817449a50fd3c74",
+      "original_dimensions": [
+        1128,
+        561
+      ],
+      "sha256": "dbad61fe1897d680438501c99f4b5d405d890cdef40cae427efa34257a4392df",
+      "image_edits": [
+        {
+          "operation": "lossless outer-margin pixel crop",
+          "rectangle_left_top_right_bottom": [
+            11,
+            0,
+            1124,
+            561
+          ],
+          "authorization": "User approved trimming only the outer margins",
+          "retained_pixels_verified_equal_to_original": true
+        }
+      ],
+      "cursor": "No pointer visible in the retained terminal area",
+      "visible_command_timestamp": "2026-12-04T01:18:56+02:00"
+    },
+    {
+      "file": "06_debian_install.png",
+      "source": "Original image supplied by Khaled Kanawati",
+      "original_sha256": "5051752d15c727984ba27344ba37e9e65a5380a186aa2ef13f46a30bbf6a1e5f",
+      "original_dimensions": [
+        1135,
+        564
+      ],
+      "sha256": "fb9070d9c51c0f23031b336ced5788bf970fe77b0b2bc565b582a693331fbed3",
+      "image_edits": [
+        {
+          "operation": "lossless outer-margin pixel crop",
+          "rectangle_left_top_right_bottom": [
+            7,
+            1,
+            1118,
+            559
+          ],
+          "authorization": "User approved trimming only the outer margins",
+          "retained_pixels_verified_equal_to_original": true
+        }
+      ],
+      "cursor": "No pointer visible in the retained terminal area",
+      "visible_command_timestamp": null,
+      "timestamp_note": "The terminal date line is outside this capture. No timestamp was added."
     }
   ],
-  "description": "Original, unedited captures of the actual Windows application and MSI file properties.",
-  "terminal_screenshots": "Three captures remain to be supplied manually."
+  "description": "Actual machine captures. Terminal captures have only the user-approved outer-margin pixel crops; commands, dates and results are unchanged."
 }

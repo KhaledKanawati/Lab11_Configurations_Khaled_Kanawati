@@ -15,11 +15,12 @@ MSI project: packaging/windows/Product.wxs
 Report and evidence
 lab11_Khaled_Kanawati.docx
 evidence/logs/
-SCREENSHOTS_TO_ADD.txt lists the remaining screenshot evidence.
+evidence/screenshots/ contains six captures, also included in the report.
+SUBMISSION_CHECKLIST.txt lists each required item and its evidence.
 
 The required MSI and DEB builds and installation checks passed. RPM is an
-optional handout exercise and is not included. Complete the screenshot
-checklist before submitting the final lab.
+optional handout exercise and is not included. All required screenshot
+evidence is included.
 
 Repository:
 https://github.com/KhaledKanawati/Lab11_Configurations_Khaled_Kanawati

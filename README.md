@@ -38,5 +38,8 @@ greeting. Original build logs, MSI properties and installation checks are in
 `evidence/logs/`. Package checksums are in `evidence/logs/SHA256SUMS.txt`.
 
 `source.zip` contains the application source, packaging files, documentation
-and build scripts. Screenshot evidence is still pending; the required captures
-are listed in `SCREENSHOTS_TO_ADD.txt`.
+and build scripts. Six screenshots are in `evidence/screenshots/` and in the
+report. `SUBMISSION_CHECKLIST.txt` maps the handout requirements to these files.
+
+The packages contain the README saved when they were built. This repository
+README records the completed submission. The optional RPM exercise is omitted.

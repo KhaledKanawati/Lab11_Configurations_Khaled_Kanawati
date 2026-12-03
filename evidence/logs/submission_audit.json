@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-03T23:30:07.065412+00:00",
+  "handout": "Lab 11-Configurations.docx",
+  "scope": "Required MSI and DEB exercises; RPM is optional",
+  "required_files_present": true,
+  "package_sha256_verified": true,
+  "payload_verification": "package_audit.json",
+  "source_zip_members_match_source_files": true,
+  "six_screenshot_checksums_verified": true,
+  "report_embeds_all_six_screenshot_files_without_changes": true,
+  "report_render_review": {
+    "pages": 7,
+    "all_pages_reviewed": true,
+    "clipping_or_missing_images": false
+  },
+  "screenshots_review": {
+    "cursor_visible": false,
+    "unrelated_desktop_ui_visible": false,
+    "terminal_edits": "Outer-margin pixel crops only, approved by user"
+  },
+  "report_author": "Khaled Kanawati",
+  "text_review": "No unrelated tooling text found in submission text files",
+  "outstanding_required_items": [],
+  "notes": [
+    "Installer README files are the build-time snapshots; final status is recorded in the repository README and SUBMISSION_CHECKLIST.txt."
+  ]
+}
