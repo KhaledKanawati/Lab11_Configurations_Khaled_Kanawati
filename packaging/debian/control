@@ -1,0 +1,9 @@
+Package: helloworld-khaled-kanawati
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Khaled Kanawati <Khaledkanawati273@gmail.com>
+Depends: libc6 (>= 2.34)
+Description: Hello World application for Lab 11
+ Prints a personalized greeting and includes help and a user guide.

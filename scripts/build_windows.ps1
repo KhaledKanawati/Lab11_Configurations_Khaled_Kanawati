@@ -18,12 +18,13 @@ if ($LASTEXITCODE -ne 0) { throw 'C# compilation failed.' }
 & .\build\windows\HelloWorld.exe
 
 Write-Host 'candle.exe -arch x86 packaging\windows\Product.wxs'
-& "$wixTools\candle.exe" -arch x86 -dProjectDir=. -out build\windows\Product.wixobj packaging\windows\Product.wxs
+& "$wixTools\candle.exe" -arch x86 '-dProjectDir=.' -out 'build\windows\Product.wixobj' 'packaging\windows\Product.wxs'
 if ($LASTEXITCODE -ne 0) { throw 'WiX compilation failed.' }
 
 $msi = Join-Path $packages 'helloworld_Khaled_Kanawati.msi'
-Write-Host 'light.exe -out packages\helloworld_Khaled_Kanawati.msi build\windows\Product.wixobj'
-& "$wixTools\light.exe" -out packages\helloworld_Khaled_Kanawati.msi build\windows\Product.wixobj
+# ICE91 concerns per-machine use of profile folders; this package is per-user only.
+Write-Host 'light.exe -sice:ICE91 -out packages\helloworld_Khaled_Kanawati.msi build\windows\Product.wixobj'
+& "$wixTools\light.exe" -sice:ICE91 -out packages\helloworld_Khaled_Kanawati.msi build\windows\Product.wixobj
 if ($LASTEXITCODE -ne 0) { throw 'WiX linking or validation failed.' }
 Get-Item -LiteralPath $msi | Select-Object Name,Length
 Write-Host 'MSI build completed successfully.'
